@@ -40,7 +40,7 @@ sha2 = { version = "0.11.0", default-features = false }
 slh-dsa = { version = "0.2.0-rc.5", default-features = false }
 spin = "0.12.0"
 thiserror = { version = "2.0", default-features = false }
-tikv-jemallocator = "0.7.0"
+tikv-jemallocator = "0.8.0"
 
 # Share the local arithmetic interface with upstream verifier implementations.
 p3-verifier-arith = { path = "verifier-arith", version = "0.8.0" }
